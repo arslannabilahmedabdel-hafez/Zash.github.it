@@ -1,0 +1,23 @@
+<svg width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="140" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00F2FE"/>
+      <stop offset="1" stop-color="#0B5ED7"/>
+    </linearGradient>
+  </defs>
+  <!-- خلفية بتدرج أزرق أكوا -->
+  <rect width="140" height="140" rx="32" fill="url(#bg)" />
+
+  <!-- رمز الحماية (درع) -->
+  <path d="M70 36 L106 56 Q106 94 70 118 Q34 94 34 56 Z" fill="#fff" fill-opacity="0.93" stroke="#00F2FE" stroke-width="3"/>
+
+  <!-- رمز البطاقة فقط (حواف دائرية) -->
+  <rect x="54" y="74" width="32" height="14" rx="5" fill="#00F2FE" fill-opacity="0.2" stroke="#0B5ED7" stroke-width="2"/>
+
+  <!-- رمز نقود -->
+  <circle cx="70" cy="65" r="8" fill="#00F2FE" fill-opacity="0.5" stroke="#0B5ED7" stroke-width="2"/>
+  <text x="70" y="70" text-anchor="middle" font-size="13" font-family="Segoe UI, Arial" font-weight="bold" fill="#0B5ED7">$</text>
+
+  <!-- حرف Z بارز وظاهر -->
+  <text x="70" y="102" text-anchor="middle" font-size="40" font-family="Segoe UI, Arial" font-weight="bold" fill="#0B5ED7" stroke="#fff" stroke-width="2" paint-order="stroke">Z</text>
+</svg>
